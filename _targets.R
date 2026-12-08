@@ -74,6 +74,7 @@ tar_option_set(
 
 # Sources every .R file in R/ into the pipeline's environment.
 tar_source("R")
+source("_targets_revision.R")   # revision_targets (Dec 2026)
 
 # ---------------------------------------------------------------------------
 # Storage format for terra objects.
@@ -554,5 +555,7 @@ list(
   # property downstream code relies on, via terra::extract(..., cells = TRUE) —
   # is identical to a freshly built template. Do not add a hasValues() check
   # against this target.
-  tar_target(grid_square, make_grid_square(), format = format_spatraster)
+  tar_target(grid_square, make_grid_square(), format = format_spatraster),
+
+  revision_targets
 )

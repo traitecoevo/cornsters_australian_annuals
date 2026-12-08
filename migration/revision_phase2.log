@@ -1,0 +1,66 @@
+2026-12-08 14:13:04.35 skipped 1 targets
+2026-12-08 14:13:04.36 dispatched target rev_set_obligate
+2026-12-08 14:13:07.30 completed target rev_set_obligate [237ms, 803.91 kB]
+2026-12-08 14:13:07.30 dispatched target rev_set_main
+2026-12-08 14:13:07.71 completed target rev_set_main [193ms, 836.98 kB]
+2026-12-08 14:13:07.72 dispatched target rev_set_herbaceous
+2026-12-08 14:13:08.09 completed target rev_set_herbaceous [167ms, 703.32 kB]
+2026-12-08 14:13:08.09 dispatched target rev_set_excl_domestic
+2026-12-08 14:13:08.50 completed target rev_set_excl_domestic [189ms, 835.41 kB]
+2026-12-08 14:13:08.50 dispatched target rev_set_strict
+2026-12-08 14:13:08.89 completed target rev_set_strict [187ms, 837.48 kB]
+2026-12-08 14:13:08.89 dispatched target rev_set_submitted
+2026-12-08 14:13:09.29 completed target rev_set_submitted [190ms, 836.15 kB]
+2026-12-08 14:13:09.29 dispatched target rev_partial_png_obligate
+2026-12-08 14:13:10.67 completed target rev_partial_png_obligate [1.2s, 1.37 MB]
+2026-12-08 14:13:10.67 dispatched target rev_coefs_csv_obligate
+2026-12-08 14:13:10.89 completed target rev_coefs_csv_obligate [51ms, 2.75 kB]
+2026-12-08 14:13:10.89 dispatched target rev_fit_csv_obligate
+2026-12-08 14:13:11.06 completed target rev_fit_csv_obligate [2ms, 1.01 kB]
+2026-12-08 14:13:11.06 dispatched target rev_overdispersion_main
+2026-12-08 14:13:12.16 completed target rev_overdispersion_main [599ms, 2.30 MB]
+2026-12-08 14:13:12.16 dispatched target rev_partial_png_main
+2026-12-08 14:13:13.43 completed target rev_partial_png_main [1.1s, 1.43 MB]
+2026-12-08 14:13:13.43 dispatched target rev_spatial_sensitivity
+2026-12-08 14:13:14.31 completed target rev_spatial_sensitivity [698ms, 1.26 kB]
+2026-12-08 14:13:14.31 dispatched target rev_coefs_csv_main
+2026-12-08 14:13:14.48 completed target rev_coefs_csv_main [1ms, 2.75 kB]
+2026-12-08 14:13:14.48 dispatched target rev_slopes_main
+2026-12-08 14:13:14.66 completed target rev_slopes_main [12ms, 1.29 kB]
+2026-12-08 14:13:14.66 dispatched target rev_fit_csv_main
+2026-12-08 14:13:14.82 completed target rev_fit_csv_main [1ms, 1.01 kB]
+2026-12-08 14:13:14.82 dispatched target rev_coefs_csv_herbaceous
+2026-12-08 14:13:14.99 completed target rev_coefs_csv_herbaceous [2ms, 2.75 kB]
+2026-12-08 14:13:14.99 dispatched target rev_partial_png_herbaceous
+2026-12-08 14:13:16.22 completed target rev_partial_png_herbaceous [1.1s, 1.24 MB]
+2026-12-08 14:13:16.22 dispatched target rev_fit_csv_herbaceous
+2026-12-08 14:13:16.40 completed target rev_fit_csv_herbaceous [2ms, 1.01 kB]
+2026-12-08 14:13:16.40 dispatched target rev_partial_png_excl_domestic
+2026-12-08 14:13:17.63 completed target rev_partial_png_excl_domestic [1.1s, 1.40 MB]
+2026-12-08 14:13:17.63 dispatched target rev_compare_domestic
+2026-12-08 14:13:17.84 completed target rev_compare_domestic [14ms, 1.69 kB]
+2026-12-08 14:13:17.84 dispatched target rev_fit_csv_excl_domestic
+2026-12-08 14:13:18.01 completed target rev_fit_csv_excl_domestic [2ms, 1.01 kB]
+2026-12-08 14:13:18.01 dispatched target rev_coefs_csv_excl_domestic
+2026-12-08 14:13:18.17 completed target rev_coefs_csv_excl_domestic [1ms, 2.74 kB]
+2026-12-08 14:13:18.18 dispatched target rev_fit_csv_strict
+2026-12-08 14:13:18.34 completed target rev_fit_csv_strict [1ms, 1.01 kB]
+2026-12-08 14:13:18.34 dispatched target rev_coefs_csv_strict
+2026-12-08 14:13:18.50 completed target rev_coefs_csv_strict [1ms, 2.77 kB]
+2026-12-08 14:13:18.50 dispatched target rev_partial_png_strict
+2026-12-08 14:13:19.76 completed target rev_partial_png_strict [1.1s, 1.39 MB]
+2026-12-08 14:13:19.76 dispatched target rev_compare_life_history
+2026-12-08 14:13:20.00 completed target rev_compare_life_history [32ms, 2.87 kB]
+2026-12-08 14:13:20.00 dispatched target rev_fit_csv_submitted
+2026-12-08 14:13:20.16 completed target rev_fit_csv_submitted [1ms, 1.01 kB]
+2026-12-08 14:13:20.17 dispatched target rev_partial_png_submitted
+2026-12-08 14:13:21.41 completed target rev_partial_png_submitted [1.1s, 1.41 MB]
+2026-12-08 14:13:21.41 dispatched target rev_coefs_csv_submitted
+2026-12-08 14:13:21.60 completed target rev_coefs_csv_submitted [1ms, 2.76 kB]
+2026-12-08 14:13:21.60 dispatched target rev_morans_resid
+2026-12-08 14:13:22.19 completed target rev_morans_resid [400ms, 318 B]
+2026-12-08 14:13:22.19 dispatched target rev_compare_csv
+2026-12-08 14:13:22.36 completed target rev_compare_csv [4ms, 21.29 kB]
+2026-12-08 14:13:22.36 dispatched target rev_models_csv
+2026-12-08 14:13:22.54 completed target rev_models_csv [3ms, 7.47 kB]
+✔ 2026-12-08 14:13:22.55 ended pipeline [18.4s, 32 completed, 29 skipped]

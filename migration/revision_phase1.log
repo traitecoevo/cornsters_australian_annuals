@@ -1,0 +1,34 @@
+2026-12-08 14:11:35.19 skipped 1 targets
+2026-12-08 14:11:35.20 dispatched target rev_state_origin
+Loading resources into memory...
+================================================================================================================================================================
+...done
+2026-12-08 14:11:47.88 completed target rev_state_origin [12.5s, 377.91 kB]
+2026-12-08 14:11:47.89 skipped 8 targets
+2026-12-08 14:11:47.89 dispatched target rev_growth_form
+Checking alignments of 30156 taxa
+
+  -> of these 29941 names have a perfect match to an accepted scientific name in the APC, and 184 names have a perfect match to a synonym in the APC.
+      Alignments being sought for remaining names.
+Summary of 30156 names:
+  -> 30154 aligned to a species or infraspecific taxon (30144 in the APC, 10 in the APNI only)
+  -> 2 aligned only to a genus and 0 only to a family
+  -> 0 could not be aligned
+  -> 160 aligned names were updated to a different name (e.g. a synonym to its accepted name, or an outdated genus to the current one)
+  -> 751 names could refer to more than one currently accepted taxon. With `taxonomic_splits = "most_likely_species"`, `suggested_name` gives the most likely species and lists the alternatives in square brackets.
+2026-12-08 14:11:57.32 completed target rev_growth_form [9.2s, 242.97 kB]
+2026-12-08 14:11:57.33 skipped 12 targets
+2026-12-08 14:11:57.33 dispatched target rev_lh_wenk2023
+Checking alignments of 29860 taxa
+
+  -> of these 29650 names have a perfect match to an accepted scientific name in the APC, and 181 names have a perfect match to a synonym in the APC.
+      Alignments being sought for remaining names.
+Summary of 29860 names:
+  -> 29858 aligned to a species or infraspecific taxon (29849 in the APC, 9 in the APNI only)
+  -> 2 aligned only to a genus and 0 only to a family
+  -> 0 could not be aligned
+  -> 157 aligned names were updated to a different name (e.g. a synonym to its accepted name, or an outdated genus to the current one)
+  -> 747 names could refer to more than one currently accepted taxon. With `taxonomic_splits = "most_likely_species"`, `suggested_name` gives the most likely species and lists the alternatives in square brackets.
+2026-12-08 14:12:08.01 completed target rev_lh_wenk2023 [10.4s, 261.90 kB]
+2026-12-08 14:12:08.01 skipped 13 targets
+✔ 2026-12-08 14:12:08.02 ended pipeline [33s, 3 completed, 26 skipped]
