@@ -42,3 +42,6 @@ _targets/
 
 # Internal working notes, not part of the public repository
 CLAUDE.md
+
+# Revision life-history scores (AusTraits dataset Wenk_2026_2), read by the pipeline
+!data/Wenk_2026_2.rds
